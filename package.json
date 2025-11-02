@@ -1,0 +1,9 @@
+{
+  "name": "time-range-merger",
+  "version": "1.0.0",
+  "description": "A module to merge time ranges with threshold",
+  "main": "my-module.js",
+  "keywords": ["time", "ranges", "merge"],
+  "author": "",
+  "license": "ISC"
+}
